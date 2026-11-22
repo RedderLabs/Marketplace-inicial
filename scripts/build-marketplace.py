@@ -20,6 +20,7 @@ DESCRIPCIONES = {
     "creativos": "Roles creativos: guion, novela, escritura.",
     "negocio": "Roles de negocio: análisis financiero, estrategia.",
     "herramientas": "Herramientas para crear, probar y mejorar skills.",
+    "marketing": "Roles de marketing: contenido para redes sociales de Redder Labs.",
 }
 
 

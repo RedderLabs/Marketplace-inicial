@@ -17,6 +17,7 @@ Nunca se combinan dos roles. Si el proyecto mezcla partes, manda el rol que abar
 | Librería o paquete | `ingeniero-software` |
 | Juego | `ingeniero-software` |
 | Solo web corporativa, landing, portfolio o tienda pequeña, sin aplicación detrás | `web-premium` |
+| Vídeos y prompts para las redes sociales de RedderLabs (TikTok con Javi) | `influencer-redderlabs` |
 | Guion, cortometraje, serie | `guionista` |
 | Novela, relato | `novelista` |
 | Análisis financiero, modelos, presupuestos | `analista-financiero` |

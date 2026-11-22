@@ -10,7 +10,7 @@
       "name": "todo",
       "displayName": "Todas las skills",
       "source": "./",
-      "description": "Instala de una vez las 4 skills del repo. No lo combines con los plugins por categoría o tendrás las skills repetidas."
+      "description": "Instala de una vez las 5 skills del repo. No lo combines con los plugins por categoría o tendrás las skills repetidas."
     },
     {
       "name": "desarrollo",
@@ -30,6 +30,15 @@
       "description": "Herramientas para crear, probar y mejorar skills.",
       "skills": [
         "./skills/skills"
+      ]
+    },
+    {
+      "name": "marketing",
+      "displayName": "Marketing",
+      "source": "./",
+      "description": "Roles de marketing: contenido para redes sociales de Redder Labs.",
+      "skills": [
+        "./skills/influencer-redderlabs"
       ]
     }
   ]
